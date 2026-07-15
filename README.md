@@ -14,9 +14,7 @@
 
 *    I’m currently building and maintaining full-stack projects utilizing **Go**.
 *    I am passionate about continuous self-improvement and maintain a daily learning habit.
-
 <br>
-
 ### Tech Stack & Tools
 
 *   **Languages & Frameworks:** Laravel, Go, PHP
@@ -26,5 +24,5 @@
 
 ### Waw
 
-<img src="assets/Profile.gif" align="right" width="180" alt="Relaxing Animation">
+<img src="assets/Profile.gif" align="center" width="180" alt="Relaxing Animation">
 
