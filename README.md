@@ -21,6 +21,7 @@
 *   **Languages & Frameworks:** Laravel, Go, PHP
 *   **Concepts:** Full-Stack Web Development, AI Integration
 
+---
 
 
 <div align="center">
