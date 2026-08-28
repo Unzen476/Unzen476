@@ -21,9 +21,7 @@
 *   **Languages & Frameworks:** Laravel, Go, PHP
 *   **Concepts:** Full-Stack Web Development, AI Integration
 
----
 
-### Waw
 
 <div align="center">
   <img src="assets/Profile.gif" width="180" alt="Relaxing Animation">
