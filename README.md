@@ -43,7 +43,6 @@
   <img src="https://img.shields.io/badge/Git-09090B?style=for-the-badge&logo=git&logoColor=F4D258" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=F4D258" alt="GitHub" />
   <img src="https://img.shields.io/badge/REST_APIs-7B2CBF?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/AI_Integration-F72585?style=for-the-badge&logo=openai&logoColor=white" alt="AI Integration" />
 
 </div>
 
