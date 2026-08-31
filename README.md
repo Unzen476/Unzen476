@@ -4,7 +4,7 @@
   <br/>
   
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&weight=600&size=24&pause=1000&color=7B2CBF&center=true&vCenter=true&width=500&lines=Hello+there+I'm+Unzen;I+am+a+full-stack+developer;Leveling+up+my+code+daily..." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=VT323&weight=600&size=28&pause=1000&color=F72585&background=09090B&center=true&vCenter=true&width=500&lines=Hello+there+I'm+Unzen;I+am+a+full-stack+developer;Leveling+up+my+code+daily..." alt="Typing SVG" />
   </a>
 </div>
 
@@ -42,7 +42,7 @@
   <!-- Tools & Concepts -->
   <img src="https://img.shields.io/badge/Git-09090B?style=for-the-badge&logo=git&logoColor=F4D258" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=F4D258" alt="GitHub" />
-  <img src="https://img.shields.io/badge/REST_APIs-7B2CBF?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/REST_API-7B2CBF?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
 
 </div>
 
@@ -54,7 +54,5 @@
   <br/>
   <br/>
   
-  <marquee scrollamount="8" width="300" direction="left" style="color: #7B2CBF; font-family: monospace;">
-    <em>"Game on. Let's build something epic."</em>
-  </marquee>
+  <img src="assets/scrolling-text.svg" alt="Animated text">
 </div>
