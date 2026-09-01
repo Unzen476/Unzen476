@@ -20,6 +20,17 @@
 
 <br><br>
 
+### 📊 Hidden MMR (Player Stats)
+
+<div align="center">
+  <!-- Aether Hacker Streak Stats (Option 2) -->
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=Unzen476&background=09090B&ring=00F0FF&fire=D500F9&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F0FF&sideLabels=00F0FF&dates=CCCCCC&excludeDaysLabel=00F0FF&hide_border=true" alt="GitHub Streak" />
+  </a>
+</div>
+
+<br>
+
 ### 🧰 Inventory (Tech Stack)
 
 <div align="center">
